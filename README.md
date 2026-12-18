@@ -126,3 +126,10 @@ Apesar dos resultados obtidos, ele ainda apresenta falsos negativos e não foi v
 A aplicação demonstra a integração entre Machine Learning, desenvolvimento Full Stack e testes automatizados.
 
 O principal aprendizado foi compreender que não basta desenvolver um modelo que faça previsões. Também é necessário avaliar seu desempenho, estabelecer critérios de qualidade e verificar se os resultados são adequados ao contexto de aplicação.
+
+## 9. Vídeo de apresentação
+
+A demonstração do MVP apresenta o treinamento do modelo,
+a aplicação Full Stack funcionando e o teste automatizado com PyTest.
+
+**[Assistir à apresentação do MVP no YouTube](https://youtu.be/jdWHAk7bvNs)**
